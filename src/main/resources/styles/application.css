@@ -1,0 +1,487 @@
+.root {
+    /* Primary Colors */
+    -fx-primary: #3498db;
+    -fx-primary-dark: #2980b9;
+    -fx-secondary: #2ecc71;
+    -fx-accent: #9b59b6;
+    
+    /* Status Colors */
+    -fx-status-open: #e74c3c;
+    -fx-status-progress: #f39c12;
+    -fx-status-resolved: #27ae60;
+    -fx-status-closed: #95a5a6;
+    
+    /* Priority Colors */
+    -fx-priority-urgent: #e74c3c;
+    -fx-priority-high: #e67e22;
+    -fx-priority-medium: #f1c40f;
+    -fx-priority-low: #27ae60;
+    
+    /* Neutral Colors */
+    -fx-dark: #2c3e50;
+    -fx-medium: #7f8c8d;
+    -fx-light: #ecf0f1;
+    -fx-white: #ffffff;
+    -fx-background: #f5f5f5;
+    
+    /* Semantic Colors */
+    -fx-success: #27ae60;
+    -fx-warning: #f39c12;
+    -fx-error: #e74c3c;
+    -fx-info: #3498db;
+    
+    /* Font Settings */
+    -fx-font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* ==================== GENERAL STYLES ==================== */
+.label {
+    -fx-text-fill: -fx-dark;
+    -fx-font-family: -fx-font-family;
+}
+
+.text-field,
+.text-area,
+.password-field {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #dfe6e9;
+    -fx-border-radius: 8px;
+    -fx-border-width: 2px;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+    -fx-text-fill: -fx-dark;
+}
+
+.text-field:focused,
+.text-area:focused,
+.password-field:focused {
+    -fx-border-color: -fx-primary;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.3), 8, 0, 0, 0);
+}
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #dfe6e9;
+    -fx-border-radius: 8px;
+    -fx-border-width: 2px;
+}
+
+.combo-box:focused {
+    -fx-border-color: -fx-primary;
+}
+
+.combo-box .list-cell {
+    -fx-padding: 8px 12px;
+}
+
+/* ==================== BUTTON STYLES ==================== */
+.button {
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-font-family: -fx-font-family;
+    -fx-font-weight: bold;
+}
+
+.button-primary {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: white;
+    -fx-padding: 10px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.3), 5, 0, 0, 2);
+}
+
+.button-primary:hover {
+    -fx-background-color: -fx-primary-dark;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.5), 8, 0, 0, 3);
+}
+
+.button-secondary {
+    -fx-background-color: -fx-secondary;
+    -fx-text-fill: white;
+    -fx-padding: 10px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(46, 204, 113, 0.3), 5, 0, 0, 2);
+}
+
+.button-secondary:hover {
+    -fx-background-color: #27ae60;
+    -fx-effect: dropshadow(gaussian, rgba(46, 204, 113, 0.5), 8, 0, 0, 3);
+}
+
+.button-danger {
+    -fx-background-color: -fx-error;
+    -fx-text-fill: white;
+    -fx-padding: 10px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(231, 76, 60, 0.3), 5, 0, 0, 2);
+}
+
+.button-danger:hover {
+    -fx-background-color: #c0392b;
+    -fx-effect: dropshadow(gaussian, rgba(231, 76, 60, 0.5), 8, 0, 0, 3);
+}
+
+.button-outline {
+    -fx-background-color: transparent;
+    -fx-border-color: -fx-primary;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-text-fill: -fx-primary;
+    -fx-padding: 10px 20px;
+}
+
+.button-outline:hover {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: white;
+}
+
+.button-subtle {
+    -fx-background-color: -fx-light;
+    -fx-text-fill: -fx-medium;
+    -fx-padding: 8px 16px;
+}
+
+.button-subtle:hover {
+    -fx-background-color: #bdc3c7;
+}
+
+/* ==================== CARD STYLES ==================== */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 3);
+    -fx-padding: 20px;
+}
+
+.card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 5);
+}
+
+.card-header {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-dark;
+    -fx-padding: 0 0 15 0;
+}
+
+.card-elevated {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 12, 0, 0, 5);
+    -fx-padding: 25px;
+}
+
+/* ==================== STATUS BADGES ==================== */
+.status-badge {
+    -fx-background-radius: 20px;
+    -fx-padding: 6px 18px;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.status-open {
+    -fx-background-color: -fx-status-open;
+}
+
+.status-in-progress {
+    -fx-background-color: -fx-status-progress;
+}
+
+.status-resolved {
+    -fx-background-color: -fx-status-resolved;
+}
+
+.status-closed {
+    -fx-background-color: -fx-status-closed;
+}
+
+/* ==================== PRIORITY BADGES ==================== */
+.priority-badge {
+    -fx-background-radius: 15px;
+    -fx-padding: 5px 12px;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.priority-urgent {
+    -fx-background-color: rgba(231, 76, 60, 0.2);
+    -fx-text-fill: -fx-priority-urgent;
+}
+
+.priority-high {
+    -fx-background-color: rgba(230, 126, 34, 0.2);
+    -fx-text-fill: -fx-priority-high;
+}
+
+.priority-medium {
+    -fx-background-color: rgba(241, 196, 15, 0.2);
+    -fx-text-fill: -fx-priority-medium;
+}
+
+.priority-low {
+    -fx-background-color: rgba(39, 174, 96, 0.2);
+    -fx-text-fill: -fx-priority-low;
+}
+
+/* ==================== TABLE STYLES ==================== */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 3);
+}
+
+.table-view .column-header {
+    -fx-background-color: -fx-light;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: -fx-dark;
+    -fx-padding: 12px;
+}
+
+.table-view .table-cell {
+    -fx-padding: 10px;
+    -fx-border-color: transparent transparent #ecf0f1 transparent;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #f8f9fa;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: rgba(52, 152, 219, 0.1);
+    -fx-text-fill: -fx-dark;
+}
+
+/* ==================== SCROLL BAR STYLES ==================== */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #bdc3c7;
+    -fx-background-radius: 10px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #95a5a6;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* ==================== ALERT/DIALOG STYLES ==================== */
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 20px;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: -fx-light;
+    -fx-background-radius: 12px 12px 0 0;
+    -fx-padding: 20px;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .content {
+    -fx-padding: 20px;
+}
+
+/* ==================== TAB PANE STYLES ==================== */
+.tab-pane {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: white;
+    -fx-padding: 10px 10px 0 10px;
+}
+
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8px 8px 0 0;
+    -fx-padding: 12px 24px;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: -fx-primary;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: -fx-medium;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+
+.tab-pane .tab-content-area {
+    -fx-background-color: white;
+    -fx-background-radius: 0 0 12px 12px;
+    -fx-padding: 20px;
+}
+
+/* ==================== PROGRESS BAR STYLES ==================== */
+.progress-bar {
+    -fx-background-color: -fx-light;
+    -fx-background-radius: 10px;
+}
+
+.progress-bar .bar {
+    -fx-background-color: -fx-primary;
+    -fx-background-radius: 10px;
+    -fx-padding: 5px;
+}
+
+/* ==================== TOOLTIP STYLES ==================== */
+.tooltip {
+    -fx-background-color: rgba(44, 62, 80, 0.95);
+    -fx-background-radius: 6px;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: 8px 12px;
+}
+
+/* ==================== MENU STYLES ==================== */
+.menu-bar {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent -fx-light transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.menu-bar .menu .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-dark;
+}
+
+.menu-bar .menu:hover {
+    -fx-background-color: -fx-light;
+}
+
+.context-menu {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0, 0, 3);
+}
+
+.menu-item {
+    -fx-padding: 10px 20px;
+}
+
+.menu-item:hover {
+    -fx-background-color: -fx-light;
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+.text-primary {
+    -fx-text-fill: -fx-primary;
+}
+
+.text-success {
+    -fx-text-fill: -fx-success;
+}
+
+.text-warning {
+    -fx-text-fill: -fx-warning;
+}
+
+.text-error {
+    -fx-text-fill: -fx-error;
+}
+
+.text-muted {
+    -fx-text-fill: -fx-medium;
+}
+
+.bg-primary {
+    -fx-background-color: -fx-primary;
+}
+
+.bg-light {
+    -fx-background-color: -fx-light;
+}
+
+.bg-white {
+    -fx-background-color: white;
+}
+
+.shadow-sm {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 5, 0, 0, 2);
+}
+
+.shadow {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 3);
+}
+
+.shadow-lg {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 5);
+}
+
+.rounded {
+    -fx-background-radius: 8px;
+}
+
+.rounded-lg {
+    -fx-background-radius: 12px;
+}
+
+.rounded-xl {
+    -fx-background-radius: 20px;
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeIn {
+    from { -fx-opacity: 0; }
+    to { -fx-opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { -fx-translate-y: -20px; -fx-opacity: 0; }
+    to { -fx-translate-y: 0; -fx-opacity: 1; }
+}
+
+.fade-in {
+    -fx-animation: fadeIn 0.3s ease-in;
+}
+
+.slide-in {
+    -fx-animation: slideIn 0.4s ease-out;
+}
+
+/* ==================== RESPONSIVE SPACING ==================== */
+.spacing-sm {
+    -fx-spacing: 10px;
+}
+
+.spacing-md {
+    -fx-spacing: 20px;
+}
+
+.spacing-lg {
+    -fx-spacing: 30px;
+}
+
+.padding-sm {
+    -fx-padding: 10px;
+}
+
+.padding-md {
+    -fx-padding: 20px;
+}
+
+.padding-lg {
+    -fx-padding: 30px;
+}
